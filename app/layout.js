@@ -21,7 +21,7 @@ const specialElite = localFont({
 export const metadata = {
   title: 'Bella Kita Mountain Retreat & Spa | Klungkung, Bali',
   description: 'Six unique Joglo-style villas, an infinity pool, dining, yoga and spa in the peaceful hills of Besan, Klungkung, Bali.',
-  metadataBase: new URL('https://bellakita.vercel.app'),
+  metadataBase: new URL('https://bellakita-six.vercel.app'),
   openGraph: {
     title: 'Bella Kita Mountain Retreat & Spa',
     description: 'Where every day is beautiful in the hills of Klungkung, Bali.',
