@@ -7,12 +7,14 @@ import Gallery from '@/components/Gallery';
 import Enquiry from '@/components/Enquiry';
 import Footer from '@/components/Footer';
 import Motion from '@/components/Motion';
+import SmoothScroll from '@/components/SmoothScroll';
 
 export default function Home() {
   return (
     <>
       <Header />
       <Motion />
+      <SmoothScroll>
       <main className="page" id="main-content">
         <Hero />
 
@@ -27,12 +29,12 @@ export default function Home() {
             </div>
             <div className="story-collage" aria-label="Bella Kita villa and pathway">
               <div className="story-photo story-photo-main">
-                <div className="story-photo-media" data-parallax>
+                <div className="story-photo-media" data-parallax="9">
                   <Image src="/images/pathway.webp" alt="A lush pathway through the Bella Kita gardens" fill sizes="(max-width: 900px) 65vw, 32vw" />
                 </div>
               </div>
               <div className="story-photo story-photo-secondary">
-                <div className="story-photo-media" data-parallax>
+                <div className="story-photo-media" data-parallax="-6">
                   <Image src="/images/hero-5.webp" alt="A timber terrace looking over the valley" fill sizes="(max-width: 900px) 40vw, 25vw" />
                 </div>
               </div>
@@ -47,6 +49,7 @@ export default function Home() {
         <Enquiry />
       </main>
       <Footer />
+      </SmoothScroll>
     </>
   );
 }

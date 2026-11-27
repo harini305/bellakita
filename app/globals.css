@@ -493,8 +493,15 @@ address { font-style: normal; }
   .form-submit { min-height: 44px; margin-top: 10px; }
 }
 
+.story-section, .villas-section, .enquiry-section { overflow: hidden; }
+.hero-line { display: block; overflow: hidden; padding-bottom: 0.08em; margin-bottom: -0.08em; }
+.hero-line > span { display: block; will-change: transform; }
+.retreat-photo-layer { position: absolute; inset: 0; opacity: 0; transform: translateZ(0); backface-visibility: hidden; will-change: transform, opacity; }
+.retreat-photo-layer:first-child, .retreat-photo-layer.active { opacity: 1; }
+.retreat-photo-layer img { backface-visibility: hidden; }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
-  .hero-slide, .hero-media, .story-photo-media { transform: none !important; }
+  .hero-slide, .hero-media, .hero-line > span, .story-photo-media, .retreat-photo-layer { transform: none !important; }
 }
