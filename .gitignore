@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+.source/
+playwright-report/
+test-results/
+*.log
+.DS_Store
